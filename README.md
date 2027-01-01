@@ -320,7 +320,7 @@ Here's a (non-exhaustive) overview cron explainers out there:
 | JavaScript | https://github.com/bradymholt/cronstrue                 |
 | Go         | https://github.com/lnquy/cron                           |
 | Python     | https://github.com/Salamek/cron-descriptor              |
-| .NET       | https://github.com/bradymholt/cron-expression-descriptor|
+| .NET       | https://github.com/bradymholt/cron-expression-descriptor%7C
 | Java       | https://github.com/grahamar/cron-parser                 |
 | Rust       | https://github.com/zslayton/cron                        |
 
